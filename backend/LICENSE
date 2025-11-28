@@ -1,0 +1,110 @@
+MIT License
+
+Copyright (c) 2025 Educational Animation Video Generator Project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+THIRD-PARTY LICENSES
+
+This project uses the following open-source libraries:
+
+1. FastAPI - MIT License
+   Copyright (c) 2018 Sebastián Ramírez
+   https://github.com/tiangolo/fastapi
+
+2. Manim Community Edition - MIT License
+   Copyright (c) 2020 The Manim Community Developers
+   https://github.com/ManimCommunity/manim
+
+3. Pydantic - MIT License
+   Copyright (c) 2017-2023 Samuel Colvin and other contributors
+   https://github.com/pydantic/pydantic
+
+4. Uvicorn - BSD License
+   Copyright (c) 2017-present, Encode OSS Ltd.
+   https://github.com/encode/uvicorn
+
+5. httpx - BSD License
+   Copyright (c) 2019, Encode OSS Ltd.
+   https://github.com/encode/httpx
+
+6. pytest - MIT License
+   Copyright (c) 2004 Holger Krekel and others
+   https://github.com/pytest-dev/pytest
+
+For complete license information of dependencies, see their respective repositories.
+
+---
+
+EDUCATIONAL USE
+
+This project was created for educational purposes and hackathon demonstrations.
+It is designed to be:
+- Easy to understand for students
+- Modifiable and extensible
+- Well-documented for learning
+- Production-ready as a reference implementation
+
+Students and educators are encouraged to:
+- Use this as a learning resource
+- Modify and extend functionality
+- Present at hackathons and competitions
+- Build upon this foundation
+
+---
+
+ATTRIBUTION
+
+If you use this project in a presentation, paper, or derivative work,
+please provide attribution to the original project.
+
+Example citation:
+"Educational Animation Video Generator - A FastAPI and Manim-based system
+for converting natural language to educational videos (2025)"
+
+---
+
+DISCLAIMER
+
+This software is provided for educational purposes. While production-ready
+in architecture, please review and adapt security, scalability, and
+deployment configurations for your specific production requirements.
+
+The fallback animation templates are simplified examples. For production
+use with diverse educational content, integration with a full LLM API
+is recommended.
+
+---
+
+CONTRIBUTING
+
+Contributions, issues, and feature requests are welcome!
+This is an educational project meant to inspire and teach.
+
+For major changes, please:
+1. Document the change thoroughly
+2. Maintain code quality and tests
+3. Update relevant documentation
+4. Keep student-friendliness in mind
+
+---
+
+Happy Learning and Building! 🎓🚀

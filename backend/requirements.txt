@@ -1,0 +1,38 @@
+# Educational Animation Video Generator - Backend Dependencies
+# Python 3.11+
+
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Data Validation & Settings
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+
+# HTTP Client
+httpx==0.25.1
+
+# Animation & Video
+manim==0.19.0
+Pillow>=10.4.0
+
+# Scientific Computing (required by Manim)
+numpy>=2.0.0
+scipy>=1.14.0
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-mock==3.12.0
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Logging (enhanced)
+colorlog==6.8.0
+
+# Optional: for better development experience
+# black==23.11.0
+# flake8==6.1.0
+# mypy==1.7.0
